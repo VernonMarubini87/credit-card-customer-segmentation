@@ -1,0 +1,22 @@
+{
+  "customers": 8950,
+  "segments": 4,
+  "silhouette_by_k": {
+    "2": 0.257,
+    "3": 0.225,
+    "4": 0.21,
+    "5": 0.225,
+    "6": 0.227,
+    "7": 0.23,
+    "8": 0.223,
+    "9": 0.188,
+    "10": 0.189
+  },
+  "stability_adjusted_rand_index": 0.985,
+  "segment_sizes": {
+    "Active shoppers": 2210,
+    "Heavy revolvers": 1504,
+    "Cash-advance users": 2482,
+    "Light users": 2754
+  }
+}

@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+# Raw Kaggle data (download separately)
+data/
