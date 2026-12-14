@@ -123,5 +123,5 @@ with tab_batch:
 
 st.caption(
     "Method: log transform → scaling → K-Means (k = 4). Data: Credit Card Dataset for Clustering (Kaggle). "
-    "[Code on GitHub](https://github.com/VernonMarubini87/bank_marketing_data_science_project)"
+    "[Code on GitHub](https://github.com/VernonMarubini87/credit-card-customer-segmentation)"
 )

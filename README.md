@@ -2,7 +2,7 @@
 
 Groups 8,950 credit card customers into four segments based on 12 months of card behaviour, and recommends a marketing action for each. It comes with a Streamlit app for exploring the segments and assigning new customers to one.
 
-**Live demo:** _coming soon_
+**Live demo:** [Open the app](https://credit-card-customer-segmentation-ryvcjxlrak624f7nwpbp3g.streamlit.app/)
 
 ## Business problem
 
